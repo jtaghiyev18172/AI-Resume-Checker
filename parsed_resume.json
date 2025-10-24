@@ -1,0 +1,11 @@
+{
+    "name": "Jane Smith",
+    "email": "jane.smith@outlook.com",
+    "phone": "+44 7890 123456",
+    "sections": {
+        "other": "Jane Smith\nEmail: jane.smith@outlook.com | Phone: +44 7890 123456 | GitHub: github.com/janesmith",
+        "Education": "M.Sc. in Data Science, University of Oxford, 2021",
+        "Experience": "Data Analyst at Amazon (2021–Present)\n(cid:127) Developed dashboards using Power BI and SQL.\n(cid:127) Automated data cleaning pipelines using Python.",
+        "Skills": "Python, R, SQL, Power BI, Data Visualization"
+    }
+}
